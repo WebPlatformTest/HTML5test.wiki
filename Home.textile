@@ -1,1 +1,23 @@
-Welcome to the html5test wiki!
+I am currently working on the next version of html5test.com. Try it out at "beta.html5test.com":http://beta.html5test.com
+These are some of the test scores achieved with the upcoming version. The maximum score is 250 at this time.
+
+**Desktop Browsers**
+
+|_.Browser|_.Version|_.Score|_.Bonus|
+|Opera|10.5|118|1|
+|Safari|4.0.5|123|4|
+|Firefox|3.6.3|139|1|
+|Chrome|5.0.342.9|167|4|
+|Chrome|5.0.377.0|178|0|
+|Safari|r57509|190|4|
+
+**Mobile devices**
+
+|_.Device|_.Operating System|_.Version|_.Score|_.Bonus|
+|-|Android|1.6|42|0|
+|Apple iPhone|iPhone OS|3.0|116|4|
+|Apple iPhone|iPhone OS|3.1|119|4|
+|Apple iPad|iPhone OS|3.2|121|4|
+|Palm Pre|WebOS|1.4|122|2|
+|-|Android|2.0 - 2.1|145|0|
+|Apple iPhone|iPhone OS|4.0|177|4|
