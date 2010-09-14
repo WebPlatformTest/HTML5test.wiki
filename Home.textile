@@ -12,7 +12,7 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |Firefox|4.0b1|199|9|
 |Chrome|5.0.342.9|167|4|
 |Chrome|6.0.490.0|217|10|
-|Webkit|r59711|224|7|
+|Webkit|r65727 |237|7|
 |Safari|r57509|190|4|
 
 **Mobile devices**
