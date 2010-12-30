@@ -1,5 +1,5 @@
 I am currently working on the next version of html5test.com. Try it out at "beta.html5test.com":http://beta.html5test.com
-These are some of the test scores achieved with the upcoming version. The maximum score is 300 at this time.
+These are some of the test scores achieved with the upcoming version. The maximum score is 377 at this time.
 
 **Desktop Browsers**
 
