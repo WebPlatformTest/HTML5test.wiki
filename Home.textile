@@ -6,16 +6,19 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |_.Browser|_.Version|_.Score|_.Bonus|
 |Opera|10.5|118|1|
 |Opera|11.0|223|7|
+|Opera|11.01|234|7|
 |Safari|4.0.5|123|4|
 |Safari|5.0|203|10|
-|Safari|5.0.3|220|7|
+|Safari|5.0.3|228|7|
 |Firefox|3.6.3|139|1|
+|Firefox|3.6.13|155|4|
 |Firefox|3.7a4|160|1|
 |Firefox|4.0b1|199|9|
 |Firefox|4.0b8|239|9|
 |Chrome|6.0.490.0|217|10|
 |Chrome|8.0.552.0|252|13|
 |Chrome|9.0.750.0|242|13|
+|Chrome|10.0.648.119 beta|288|13|
 |Webkit|r65727 |237|7|
 |Safari|r57509|190|4|
 
@@ -30,3 +33,4 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |-|Firefox Mobile|1.0|139|1|
 |-|Android|2.0 - 2.1|145|0|
 |Apple iPhone|iPhone OS|4.0|177|4|
+|Apple iPhone|iPhone OS|4.2|206|7|
