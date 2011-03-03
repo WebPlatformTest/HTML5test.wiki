@@ -1,5 +1,5 @@
 I am currently working on the next version of html5test.com. Try it out at "beta.html5test.com":http://beta.html5test.com
-These are some of the test scores achieved with the upcoming version. The maximum score is 377 at this time.
+These are some of the test scores achieved with the upcoming version. The maximum score is 400 at this time.
 
 **Desktop Browsers**
 
@@ -12,6 +12,7 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |Safari|5.0.3|228|7|
 |Firefox|3.6.3|139|1|
 |Firefox|3.6.13|155|4|
+|Firefox|3.6.14|155|4|
 |Firefox|3.7a4|160|1|
 |Firefox|4.0b1|199|9|
 |Firefox|4.0b8|239|9|
@@ -19,8 +20,9 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |Chrome|6.0.490.0|217|10|
 |Chrome|8.0.552.0|252|13|
 |Chrome|9.0.750.0|242|13|
-|Chrome|10.0.648.119 beta|288|13|
+|Chrome|10.0.648.126 beta|288|13|
 |Chrome|11.0.686.1 dev|293|13|
+|IE|8.0|32|0|
 |IE|9rc|130|5|
 |Webkit|r65727 |237|7|
 |Safari|r57509|190|4|
@@ -37,5 +39,6 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |-|Android|2.0 - 2.1|145|0|
 |-|Android|2.2|192|0|
 |Apple iPhone|iPhone OS|4.0|177|4|
+|Apple iPhone|iPhone OS|4.1|195|7|
 |Apple iPhone|iPhone OS|4.2|206|7|
 |Apple iPhone|iPhone OS|4.3|206|7|
