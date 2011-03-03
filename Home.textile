@@ -15,10 +15,13 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |Firefox|3.7a4|160|1|
 |Firefox|4.0b1|199|9|
 |Firefox|4.0b8|239|9|
+|Firefox|4.0b12|255|9|
 |Chrome|6.0.490.0|217|10|
 |Chrome|8.0.552.0|252|13|
 |Chrome|9.0.750.0|242|13|
 |Chrome|10.0.648.119 beta|288|13|
+|Chrome|11.0.686.1 dev|293|13|
+|IE|9rc|130|5|
 |Webkit|r65727 |237|7|
 |Safari|r57509|190|4|
 
@@ -32,5 +35,7 @@ These are some of the test scores achieved with the upcoming version. The maximu
 |Palm Pre|WebOS|1.4|122|2|
 |-|Firefox Mobile|1.0|139|1|
 |-|Android|2.0 - 2.1|145|0|
+|-|Android|2.2|192|0|
 |Apple iPhone|iPhone OS|4.0|177|4|
 |Apple iPhone|iPhone OS|4.2|206|7|
+|Apple iPhone|iPhone OS|4.3|206|7|
