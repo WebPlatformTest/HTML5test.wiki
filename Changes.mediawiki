@@ -1,0 +1,54 @@
+==From 3.0 to 4.0==
+There were a number of bugfixes and a couple of new tests. Additionally the points awarded by existing tests were in certain cases modified. The most notable changes are the getUserMedia method which was worth 20 points and now only 10. IndexedDB which was worth 10 points and now 15. 
+
+In a couple of cases I decided to stop awarding points altogether. The HTML5 doctype isn't worth any points anymore because every browser supports this. Drag and drop because it can only be properly implemented on systems with a mouse. Given that touch based devices are now ubiquitous, it seem unfair that they could not get the maximum number of points. And finally the filesystem API which failed to gain traction as a standard and isn't implemented besides by some Webkit based browsers.
+
+One additional tests which isn't listed below is Opus audio support, which is worth one bonus point.
+
+{|
+|  '''Feature''' || '''Original points''' || '''New points'''
+|-
+| HTML5 doctype || 1 || -
+|-
+| Video subtitles || 10 || 9
+|-
+| Data attributes || 4 || 7
+|-
+| A download attribute || - || 1
+|-
+| A ping attribute || - || 1
+|-
+| Form and time fields || 2 || 3
+|-
+| Form noValidate || 1 || 2
+|-
+| Drag and drop || 19 || -
+|-
+| Contenteditable || 8 || 9
+|-
+| Spellcheck || 1 || 2
+|-
+| History || 5 || 10
+|-
+| Iframe sandboxing || 5 || 10
+|-
+| Scoped styles || 2 || 5
+|-
+| Async scripts || 2 || 3
+|- 
+| Eventsource || 10 || 8
+|-
+| Filesystem || 10 || -
+|-
+| IndexedDB || 10 || 15
+|-
+| getUserMedia || 20 || 10
+|-
+| WebAudio || 4 || 5
+|-
+| Fullscreen || 2 || 4
+|-
+| Pointerlock || - || 3
+|-
+| requestAnimationFrame || 2 || 3
+|}
