@@ -36,6 +36,8 @@ One additional tests which isn't listed below is Opus audio support, which is wo
 |-
 | Async scripts || 2 || 3
 |- 
+| Mutation Observer || - || 3
+|- 
 | Eventsource || 10 || 8
 |-
 | Filesystem || 10 || -
