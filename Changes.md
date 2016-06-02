@@ -4,6 +4,7 @@ Proposed:
 - Add `requestIdleCallback()` (#448)
 - Add Web Payments (#444)
 - Add Web Authentication (#443)
+- Add WebVR (#449)
 - Add Subresource Integrity (#412)
 - Add test for `min length` (#409)
 - Update `<menu`> type popup (#419)
