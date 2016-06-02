@@ -24,3 +24,25 @@ Changed:
 
 ## Changes from 6 to 7
 
+Add:
+- Add `<script defer>`
+- Add `<data>`
+- Add Internationalization API
+- Add Encoding API
+- Add Fetch API
+- Add Web Animation API
+- Add Media Stream recorder
+- Add Directory upload
+- Add codecs: Dolby Digital, Dolby Digital Plus
+- Add codecs: H.265
+
+Removed:
+- Remove Seamless iframes
+- Remove scoped style elements
+
+Changed:
+- Added the new API for Shadow DOM
+- Improve detection of Pointer Events
+- Improve detection of Speech Synthesis
+- Deprecate `<input type=datetime>`
+- Deprecate `<keygen>`
