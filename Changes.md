@@ -1,4 +1,4 @@
-==From 7 to 8==
+## Changes from 7 to 8
 
 Proposed:
 - Add requestIdleCallback() (#448)
@@ -6,7 +6,7 @@ Proposed:
 - Add Web Authentication (#443)
 - Add Subresource Integrity (#412)
 - Add test for minlength (#409)
-- Update <menu> type popup (#419)
+- Update `<menu`> type popup (#419)
 - Remove HTML Imports (#442)
 - Remove script execution events (#438)
 
@@ -19,5 +19,9 @@ Changed:
 - Change drawSystemFocusRing() to drawFocusIfNeeded() (#425, #433)
 
 
-==From 6 to 7==
+***
+
+
+## Changes from 6 to 7
+
 
