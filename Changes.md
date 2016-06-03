@@ -6,7 +6,7 @@ Proposed:
 - Add Web Authentication (#443)
 - Add WebVR (#449)
 - Add Subresource Integrity (#412)
-- Add test for `min length` (#409)
+- Add test for `minlength` (#409)
 - Update `<menu`> type popup (#419)
 - Remove HTML Imports (#442)
 - Remove script execution events (#438)
