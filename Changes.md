@@ -1,15 +1,19 @@
 ## Changes from 7 to 8
 
 Proposed:
-- Add `requestIdleCallback()` (#448)
-- Add Web Payments (#444)
-- Add Web Authentication (#443)
-- Add WebVR (#449)
-- Add Subresource Integrity (#412)
 - Add test for `minlength` (#409)
 - Update `<menu`> type popup (#419)
 - Remove HTML Imports (#442)
 - Remove script execution events (#438)
+
+Added:
+- Add `requestIdleCallback()` (#448)
+- Add Web Payments (#444)
+- Add Web Authentication (#443)
+- Add Credential Management (#457)
+- Add WebVR (#449)
+- Add WebGL 2 (#456)
+- Add Subresource Integrity (#412)
 
 Removed:
 - `addSearchProvider()` because it is deprecated (#441)
