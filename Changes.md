@@ -14,6 +14,8 @@ Added:
 - Add WebVR (#449)
 - Add WebGL 2 (#456)
 - Add Subresource Integrity (#412)
+- Add ES6 Modules (#450)
+- Add Screen Capture (#464)
 
 Removed:
 - `addSearchProvider()` because it is deprecated (#441)
